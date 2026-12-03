@@ -18,4 +18,4 @@ npm run dev
 npm run build   # output in dist/
 ```
 
-Deploy `dist/` to Cloudflare Pages (build command `npm run build`, output directory `dist`).
+Deployed on Cloudflare Workers (static assets): build command `npm run build`, deploy command `npx wrangler deploy` (settings in `wrangler.jsonc`).
